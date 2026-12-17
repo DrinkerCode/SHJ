@@ -1,0 +1,188 @@
+.SHJ-forget{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+#Video-back{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	overflow: hidden;
+	/* background-color: red; */
+	/* background-color: rebeccapurple; */
+}
+#Video-back video{
+	width: 100%;
+	height: 110%;
+	position: absolute;
+	top: -5%;
+	object-fit: fill;
+	z-index: -999;
+}
+#form-box{
+	width: 35%;
+	height: 70%;
+	background: linear-gradient(to top,rgba(255,255,255,0.1),rgba(255,255,255,0.8));
+	border-radius: 5% 0 5% 5%;
+	position: absolute;
+	left: 32.5%;
+	top: 20%;
+	backdrop-filter: blur(16px);
+	/* opacity: 0.8; */
+}
+#ai-or-error{
+	width: 4%;
+	height: 40%;
+	background: linear-gradient(to top,rgba(255,255,255,0),rgba(255,255,255,0.8));
+	border-radius: 0% 5% 5% 0%;
+	position: absolute;
+	left: 67.5%;
+	top: 20%;
+	z-index: -99;
+}
+@font-face {
+	font-family: '毛笔';
+	src: url('../../font/字魂武林江湖体.ttf');
+}
+#form-title{
+	width: 100%;
+	height: 5%;
+	padding-left: 35%;
+	padding-top: 5%;
+	font-size: 40px;
+	font-family: '毛笔';
+	color: black;
+	font-weight: 800;
+}
+#form-box form{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+.inputbox{
+	width: 60%;
+	height: 6%;
+	font-size: 28px;
+	font-family: '毛笔';
+	position: absolute;
+	/* background-color: rebeccapurple; */
+}
+.inputbox:hover{
+	color: rgba(38, 28, 75, 1.0);
+}
+.inputbox input{
+	width: 70%;
+	height: 100%;
+	position: absolute;
+	right: 0%;
+	border: none;
+	font-family: '毛笔';
+	text-align: center;
+	border-radius: 100px;
+	background:none;
+	border-bottom: 1px solid black;
+	font-weight: 800;
+	font-size: 28px;
+}
+.inputbox p{
+	width: 30%;
+	height: 100%;
+	position: absolute;
+	left: 0%;
+	text-align: center;
+	font-size: 28px;
+	font-family: '毛笔';
+		font-weight: 800;
+	/* background-color: rebeccapurple; */
+}
+.inputbox p img{
+	width: 25%;
+	position: absolute;
+	left: -9%;
+}
+#usernamebox{
+	left: 15%;
+	top: 15%;
+}
+#questionbox1{
+	left: 15%;
+	top: 25%;
+}
+.questionbox p{
+	width: 100%;
+	text-align: left;
+}
+.questionbox img{
+	
+}
+#questionbox2{
+	left: 15%;
+	top: 45%;
+}
+#answerbox{
+	left: 15%;
+	top: 35%;
+}
+#answerbox2{
+	left: 15%;
+	top: 55%;
+}
+#questionbox3{
+	left: 15%;
+	top: 65%;
+}
+#answerbox3{
+	left: 15%;
+	top: 75%;
+}
+#newPasswordbox{
+	left: 15%;
+	top: 85%;
+}
+
+#Starbox{
+	left: 14%;
+	top: 92%;
+	border: none;
+}
+#Starbox input{
+	border: none;
+}
+#AI-box{
+	width: 400%;
+	height: 100%;
+	position: absolute;
+	top: -20%;
+	left: -80%;
+	/* background-color: rebeccapurple; */
+}
+#AI-box img{
+	width: 100%;
+	height: 100%;
+}
+#AI-chat{
+	position: absolute;
+	width: 10%;
+	height: 90%;
+	/* background-color: rebeccapurple; */
+	bottom: 0%;
+	right: 0;
+	font-size: 35px;
+	font-family: '毛笔';
+	font-weight: 800;
+}
+#page-return{
+	width: 10%;
+	height: 8%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	right: 0;
+	font-size: 45px;
+	font-family: '毛笔';
+}
+#page-return:hover{
+	color: gold;
+	cursor: pointer;
+}

@@ -1,0 +1,167 @@
+#mibaoContent{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	/* background: url('../../img/mibao/background.png'); */
+	overflow: hidden;
+}
+#mibaoback{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	z-index: -1;
+}
+@font-face {
+	font-family: '毛笔';
+	src: url('../../font/字魂武林江湖体.ttf');
+}
+#My-title{
+	background:linear-gradient(to bottom,rgba(255,255,255,0.9)10%,rgba(0,0,0,0));
+	padding-top: 4%;
+	margin-left: 5%;
+	width: 80px;
+	font-size: 100px;
+	font-family: '毛笔';
+}
+#form-box{
+	width: 80%;
+	height:100%;
+	position: absolute;
+	top: 0%;
+	right: 10%;
+	/* background-color: rebeccapurple; */
+}
+#page-return{
+	width: 10%;
+	height: 8%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	right: 0;
+	font-size: 45px;
+	font-family: '毛笔';
+}
+#page-return:hover{
+	color: gold;
+	cursor: pointer;
+}
+.mibaoform{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+
+	/* z-index: -1; */
+}
+.questionbox{
+	width: 80%;
+	height: 20%;
+	/* background-color: navajowhite; */
+	position: absolute;
+	left: 10%;
+	top: 25%;
+	
+}
+#answer1{
+	top: 55%;
+}
+#mibaoresult{
+	width: 5%;
+	height: 80%;
+	position: absolute;
+	top: 20%;
+	font-size: 75px;
+	font-family: '毛笔';
+	right: 2%;
+	bottom: 0%;
+	/* padding-bottom: 0%; */
+	background:linear-gradient(to top,rgba(255,255,255,0.9)10%,rgba(0,0,0,0));
+	padding-top: 4%;
+}
+#answer2{
+	top: 55%;
+	z-index: -2;
+}
+	
+#answer3{
+	top: 55%;
+	z-index: -2;
+}
+#two-question{
+	z-index: -2;
+}
+#three-question{
+	z-index: -3;
+}
+#question2{
+	z-index: -100;
+}
+#question3{
+	z-index: -100;
+}
+.questionbox input{
+	width: 100%;
+	height: 100%;
+	background: none;
+	border: none;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	z-index: 1;
+	font-size: 75px;
+	font-family: '毛笔';
+	text-align: center;
+	border-bottom: 4px solid black;
+}
+.questionbox label{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	font-size: 75px;
+	font-family: '毛笔';
+	padding: 2%;
+	transition: all 1s linear; 
+}
+
+.inputsubmit{
+	width: 40%;
+	height: 20%;
+	/* background-color: navajowhite; */
+	position: absolute;
+	left: 30%;
+	top: 75%;
+	font-size: 105px;
+	font-family: '毛笔';
+	padding: 2%;
+	text-align: center;
+	/* background-color: rebeccapurple; */
+}
+#next1{
+	z-index: 1;
+}
+#next3{
+	z-index: -999;
+}
+#next3 input{
+	width: 100%;
+	height: 100%;
+	background: none;
+	border: none;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	z-index: 1;
+	font-size: 105px;
+	font-family: '毛笔';
+	text-align: center;
+}
+.inputsubmit:hover{
+	cursor: pointer;
+	color: ghostwhite;
+}
+/* .questionbox input:focus~ label{
+	transform: translateY(-60px);
+	font-size: 15px;
+} */

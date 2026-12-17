@@ -1,0 +1,27 @@
+{
+	"name": "山海经",
+	"version": "1.0.0",
+	"description": "",
+	"main": "main.js",
+	"scripts": {
+		"start": "electron .",
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"dist": "electron-builder"			 // 这里
+	},
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"electron": "^24.1.2",
+		"electron-builder": "^23.6.0"
+	},
+	"build": {								 // 这里
+		"appId": "com.example.your-app",
+		"win": {
+			"target": "nsis"
+		},
+		"nsis": {
+			"oneClick": false,
+			"allowToChangeInstallationDirectory": true
+		}
+	}
+}

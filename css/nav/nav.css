@@ -1,0 +1,73 @@
+#navContent{
+	width: 100%;
+	height: 100%;
+	/* background:linear-gradient(rgb(168, 127, 65)50%,rgb(255, 255, 255)); */
+	position: absolute;
+	backdrop-filter: blur(16px);
+}
+@font-face {
+	font-family: '毛笔';
+	src: url('../../font/字魂武林江湖体.ttf');
+}
+#Video-back{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	overflow: hidden;
+	/* background-color: red; */
+	/* background-color: rebeccapurple; */
+}
+#Video-back video{
+	width: 100%;
+	height: 110%;
+	position: absolute;
+	top: -5%;
+	object-fit: fill;
+	z-index: -999;
+}
+.SHJ-nav{
+	width: 14%;
+	height: 35%;
+	/* background-color: rebeccapurple; */
+	position: relative;
+	top: 25.5%;
+	float: left;
+	left: 2%;
+	margin-top: 2%;
+	margin-left: 4.5%;
+	transition: all 1S linear;
+	font-family: '毛笔';
+	text-align: center;
+	font-size: 28px;
+	color: white;
+}
+.li-title{
+	transition: all 0.5S linear;
+}
+.SHJ-nav:hover{
+	cursor: pointer;
+	transform: rotate(4deg) translateY(150px);
+}
+.SHJ-nav:hover .li-title{
+	color: gold;
+	transform: rotate(4deg) translateY(-20px);
+}
+.SHJ-nav img{
+	width: 100%;
+	height: 90%;
+	position: absolute;
+	bottom: 0;
+	left: 0%;
+}
+#nav-title{
+	width: 100%;
+	height: 15%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	text-align: center;
+	font-size: 105px;
+	font-family: '毛笔';
+	font-weight: 900;
+}

@@ -1,0 +1,286 @@
+#AI-Content{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	/* background-color: rebeccapurple; */
+}
+@font-face {
+	font-family: '毛笔';
+	src: url('../../font/字魂武林江湖体.ttf');
+}
+#AI-Contentback{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	z-index: -1;
+}
+#AI-SessionContent{
+	height: 95%;
+	width: 10%;
+	position: absolute;
+	left: 0%;
+	top: 5%;
+	backdrop-filter: blur(5px);
+	background-color: rgba(139, 106, 71, 0.2);
+}
+#AI-Nav{
+	width: 100%;
+	height: 5%;
+	position: relative;
+	background-color: rgba(139, 106, 71, 0.3);
+	top: 0%;
+	left: 0%;
+}
+#Ai-from{
+	height: 100%;
+	position: absolute;
+	right: 5%;
+	/* background-color: green; */
+	font-size: 20px;
+	padding-top: 0.5%;
+	font-family: '毛笔';
+}
+#Ai-retrun{
+	/* width:30%; */
+	height: 100%;
+	position: absolute;
+	right: 2%;
+	/* background-color: green; */
+	font-size: 20px;
+	padding-top: 0.5%;
+	font-family: '毛笔';
+}
+.nav-li:hover{
+	color: white;
+}
+#Ai-title{
+	height: 100%;
+	position: absolute;
+	left: 0%;
+	/* background-color: green; */
+	font-size: 25px;
+	padding-top: 0.5%;
+	padding-left: 2%;
+	font-family: '毛笔';
+}
+#NewSeesionBotton{
+	width: 90%;
+	height: 4%;
+	position: absolute;
+	top: 2%;
+	left: 5%;
+	border-radius: 100px;
+	background-color: rgba(144, 111, 75, 1.0);
+	text-align: center;
+	padding-top: 2%;
+	font-size: 25px;
+	font-family: '毛笔';
+	color: white;
+}
+#NewSeesionBotton:hover{
+	background-color: rgba(139, 106, 71, 1.0);
+}
+#SessionNav{
+	width: 100%;
+	height: 90%;
+	border-top: 1px solid black;
+	position: absolute;
+	bottom: 0%;
+	
+	overflow: scroll;
+}
+.Sessionli{
+	width: 90%;
+	height: 8%;
+	position: relative;
+	left: 5%;
+	border-radius: 20px;
+	margin-top: 10%;
+	border: 1px solid black;
+	transition: all 0.3s linear;
+	/* background-color: rebeccapurple; */
+}
+.Sessionli:hover{
+	border-radius: 50px;
+	background-color: rgba(139, 106, 71, 0.2);
+}
+#ChatContentBox{
+	width: 90%;
+	height: 95%;
+	position: absolute;
+	right: 0;
+	bottom: 0%;
+	
+	background-color: rgba(139, 106, 71, 0.1);
+}
+#ChatContent{
+	width: 60%;
+	height: 80%;
+	overflow: scroll;
+	backdrop-filter: blur(5px);
+	position: absolute;
+	left: 20%;
+	top: 0;
+}
+#ChatForm{
+	width: 60%;
+	height: 18%;
+	position: absolute;
+	left: 20%;
+	bottom: 0;
+	background-color: rgba(139, 106, 71, 0.3);
+}
+#ChatMain{
+	width: 90%;
+	height: 90%;
+	position: absolute;
+	left: 5%;
+	top: 5%;
+	background-color: rgba(139, 106, 71, 0.1);
+	/* background-color: red; */
+	font-size: 15px;
+	font-family: '毛笔';
+	overflow: scroll;
+}
+.SessionLog{
+	width: 16%;
+	height: 40%;
+	position: absolute;
+	left: 10%;
+	top: 20%;
+	/* background-color: rebeccapurple; */
+}
+.SessionLog img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+}
+.FirstContent{
+	width: 70%;
+	height: 50%;
+	position: absolute;
+	right: 3%;
+	top: 10%;
+	/* background-color: antiquewhite; */
+	overflow: hidden;
+	font-size: 15px;
+	font-family: '毛笔';
+	white-space: nowrap;
+	padding: 5%;
+	text-align: center;
+}
+.BuildTime{
+	width: 90%;
+	height: 20%;
+	position: absolute;
+	bottom: 10%;
+	left: 5%;
+	text-align: center;
+	font-size: 12px;
+	font-family: '毛笔';
+	/* background-color: red; */
+}
+.AIChat{
+	width: 80%;
+	position: relative;
+	font-size: 20px;
+	font-family: '毛笔';
+	/* background-color: rebeccapurple; */
+	line-height: 220%;
+	 text-indent: 3em;
+	 background-color: rgba(139, 106, 71, 0.2);
+	 color: white;
+	 padding-bottom: 7%;
+	 font-weight: 200;
+	 padding-left: 5%;
+	 padding-right: 5%;
+	 margin: 2%;
+	 margin-top: 10%;
+}
+.AI-img{
+	width: 6%;
+	height: 15%;
+	position: absolute;
+	left: 1%;
+	/* background-color: rebeccapurple; */
+}
+.AI-img img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0%;
+}
+.My-img{
+	width: 6%;
+	height: 15%;
+	position: absolute;
+	right: 1%;
+	/* background-color: rebeccapurple; */
+}
+.MyChat{
+	width: 80%;
+	position: relative;
+	right: 0%;
+	font-size: 20px;
+	font-family: '毛笔';
+	/* background-color: rebeccapurple; */
+	line-height: 220%;
+	 text-indent: 3em;
+	 background-color: rgba(139, 106, 71, 0.2);
+	 color: white;
+	 padding-bottom: 7%;
+	 font-weight: 200;
+	 padding-left: 5%;
+	 padding-right: 5%;
+	 margin-top: 10%;
+	 margin-left: 20%;
+}
+.My-img img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0%;
+}
+#ChatForm textarea{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	resize: none;
+	background: none;
+	border: 1px solid white;
+	font-size: 20px;
+	font-family: '毛笔';
+	/* background-color: rebeccapurple; */
+	line-height: 220%;
+	color: white;
+	text-indent: 3em;
+	padding-left: 5%;
+	padding-right: 5%;
+	 word-spacing: 3em;
+}
+#submit{
+	width: 3%;
+	height: 16%;
+	position: absolute;
+	right: 2%;
+	bottom: 2%;
+	/* background-color: rebeccapurple; */
+}
+#submit img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+}
+#submit input{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	/* background: url('../../img/zhineng/xinghuo.svg'); */
+	border: none;
+	opacity: 0;
+}
+#submit input:hover{
+	cursor: pointer;
+}

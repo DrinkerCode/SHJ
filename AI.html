@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>灵·智能</title>
+		<link rel="stylesheet" href="css/main.css" />
+		<link rel="stylesheet" href="css/zhineng/zhineng.css" />
+	</head>
+	<body>
+		<div id="AI-Content">
+			<img id="AI-Contentback" src="img/home/背景图片.png" />
+			<div id="AI-Nav">
+				<div id="Ai-title">灵·智能</div>
+				<a href="Nav.html"><div id="Ai-retrun" class="nav-li">返回</div></a>
+				<div id="Ai-from" class="nav-li"> <a href="index.html">首页</a></div>
+			</div>
+			<div id="AI-SessionContent">
+				<div id="NewSeesionBotton"><a href="#"></a>新建对话</div>
+				<div id="SessionNav">
+					<div class="Sessionli">
+						<div class="SessionLog"><img src="img/login/注册.png" /></div>
+						<div class="FirstContent">输入第一段文字</div>
+						<div class="BuildTime">2023-12-25 12:30:41</div>
+					</div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+					<div class="Sessionli"></div>
+				</div>
+
+			</div>
+			<div id="ChatContentBox">
+				<div id="ChatContent">
+					<div id="ChatMain">
+						<div class="AIChat">
+							<div class="AI-img"><img src="img/login/用户.png"/></div>
+							在这个Java方法中，我们首先准备一个CallableStatement来调用InsertDialogueRecord存储过程，并设置用户ID、是否为AI发送、消息内容和会话ID作为输入参数。执行存储过程后，由于您的存储过程通过SELECT语句返回结果，所以我们需要通过getResultSet()方法获取结果集并从中读取数据。
+
+							注意：上述代码假设了数据库连接方法getConnection()已实现，并且在实际应用中可能需要处理更详细的错误情况。此外，存储过程中使用的是字符串'发送成功'和'发送失败: ' +
+							数字的形式返回结果，因此这里同样以字符串形式接收结果。
+						</div>
+						<div class="MyChat">
+							<div class="My-img"><img src="img/login/忘记密码.png"/></div>
+							在这个Java方法中，我们首先准备一个CallableStatement来调用InsertDialogueRecord存储过程，并设置用户ID、是否为AI发送、消息内容和会话ID作为输入参数。执行存储过程后，由于您的存储过程通过SELECT语句返回结果，所以我们需要通过getResultSet()方法获取结果集并从中读取数据。
+						</div>
+						<div class="AIChat">
+							<div class="AI-img"><img src="img/login/用户.png"/></div>
+							在这个Java方法中，我们首先准备一个CallableStatement来调用InsertDialogueRecord存储过程，并设置用户ID、是否为AI发送、消息内容和会话ID作为输入参数。执行存储过程后，由于您的存储过程通过SELECT语句返回结果，所以我们需要通过getResultSet()方法获取结果集并从中读取数据。
+						
+							注意：上述代码假设了数据库连接方法getConnection()已实现，并且在实际应用中可能需要处理更详细的错误情况。此外，存储过程中使用的是字符串'发送成功'和'发送失败: ' +
+							数字的形式返回结果，因此这里同样以字符串形式接收结果。
+						</div>
+					</div>
+				</div>
+				<div id="ChatForm">
+					<textarea name="Chat-formUser"></textarea>
+					<div id="submit"><img src="img/zhineng/xinghuo.svg"/><input type="submit" value=""/></div>
+				</div>
+			</div>
+		</div>
+	</body>
+	<script src="js/jquery-3.4.1.js"> </script>
+	<script src="js/zhinneng/zhineng.js"></script>
+</html>

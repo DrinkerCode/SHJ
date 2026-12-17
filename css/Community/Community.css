@@ -1,0 +1,611 @@
+#CommunityContent{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	background: url('../../img/Community/社区背景.png');
+	overflow: scroll;
+}
+@font-face {
+	font-family: '毛笔';
+	src: url('../../font/字魂武林江湖体.ttf');
+}
+#CommunityNav{
+	width: 100%;
+	height: 4%;
+	position: absolute;
+	top: 0%;
+	background-color: rgba(139, 106, 71, 0.5);
+}
+#CommunityHead{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	top: 4%;
+	background-color: rgba(139, 106, 71, 0.3);
+}
+#CommunityMainBox{
+	width: 100%;
+	height: 86%;
+	position: absolute;
+	top: 14%;
+	background-color: rgba(139, 106, 71, 0.2);
+	
+}
+#CommunityMain{
+	width: 60%;
+	height: 100%;
+	position: absolute;
+	top: 0%;
+	left: 20%;
+	background-color: rgba(139, 106, 71, 0.3);
+	overflow: scroll;
+}
+#CommunityMainNav{
+	width: 100%;
+	height: 5%;
+	background-color: rgba(139, 106, 71, 0.5);
+	position: absolute;
+	top: 1%;
+	text-align: center;
+	font-size: 20px;
+	padding-top: 0.8%;
+	font-family: '毛笔';
+}
+	
+#CommunityMainBanner{
+	width: 100%;
+	height: 24%;
+	position: absolute;
+	top: 6%;
+}
+#CommunityMainBanner img{
+	width: 100%;
+	height: 100%;
+}
+#CommunityMainContent{
+	width: 100%;
+	height: 70%;
+	position: absolute;
+	bottom: 0%;
+	/* overflow: scroll; */
+	
+}
+.nav-li{
+	width: 6%;
+	height: 100%;
+	/* background-color: red; */
+	text-align: center;
+	font-size: 18px;
+	padding-top: 0.4%;
+	font-family: '毛笔';
+	float: left;
+	position: relative;
+	left: 55%;
+	
+}
+
+#HeadTitle{
+	width: 10%;
+	height: 100%;
+	font-size: 54px;
+	padding-top: 0.4%;
+	font-family: '毛笔';
+	color: white;
+	position: absolute;
+	left: 25%;
+	padding-top: 0.9%;
+	/* background-color: red; */
+}
+#HeadSerch{
+	width: 40%;
+	height: 100%;
+	/* background-color: red; */
+	position: absolute;
+	left: 35%;
+}
+#HeadSerch #SerchInput{
+	width: 80%;
+	height: 40%;
+	position: absolute;
+	left: 2%;
+	top: 30%;
+	font-size: 25px;
+	text-align: center;
+	font-family: '毛笔';
+}
+#SerchSubmit{
+	width: 18%;
+	height: 40%;
+	position: absolute;
+	left: 84%;
+	top: 30%;
+	border: none;
+	color: white;
+	font-family: '毛笔';
+	background-color: rgba(139, 106, 71, 1);
+}
+#MainContentHead{
+	width: 100%;
+	height: 15%;
+	background-color: rgba(139, 106, 71, 0.6);
+	position: absolute;
+	top: 0%;
+	z-index: 1;
+}
+#ContentHeadImg{
+	width: 190px;
+	height: 190px;
+	background-color: white;
+	position: absolute;
+	left: 5%;
+	bottom: -80px;
+	z-index: 2;
+}
+#ContentHeadImg img{
+	width: 96%;
+	height: 96%;
+	position: absolute;
+	left: 2%;
+	top: 2%;
+}
+#MainContentHeadTtile{
+	padding-top: 1.5%;
+	width: 20%;
+	height: 100%;
+	position: absolute;
+	/* background-color: rebeccapurple; */
+	left: 25%;
+	font-size: 22px;
+	font-family: '毛笔';
+	color: white;
+}
+#MainContentHeadTtile p{
+	font-size: 15px;
+	margin-top: 10%;
+}
+#MainTitle-Button{
+	width: 40%;
+	height: 40%;
+	background-color: rgba(189, 143, 96, 1.0);
+	border-radius: 5px;
+	position: absolute;
+	top: 10%;
+	left: 55%;
+	padding-top: 1.5%;
+	color: white;
+	text-align: center;
+}
+#CommunityMessage{
+	width: 15%;
+	height: 100%;
+	position: absolute;
+	/* background-color: green; */
+	left: 45%;
+	font-size: 15px;
+	font-family: '毛笔';
+	padding-top: 1%;
+}
+#CommunityMessage p{
+	float: left;
+	margin-left: 2%;
+	color: white;
+	padding-top: 5%;
+}
+#CommunityMessage label{
+	float: left;
+	margin-left: 15%;
+	padding-top: 5%;
+}
+	
+#Community-qiandao{
+	width: 12%;
+	height: 70%;
+	position: absolute;
+	/* background-color: green; */
+	top: 15%;
+	right:10%;
+	font-size: 35px;
+	font-family: '毛笔';
+	padding-top: 0.8%;
+	color: white;
+	background-color: rgba(89, 67, 44, 1.0);
+	border-radius: 5px;
+	text-align: center;
+}
+#CommunitySession{
+	width: 100%;
+	/* height: 85%; */
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 15%;
+	background-color: rgba(189, 143, 96, 0.4);
+	
+}
+#SessionTop{
+	width: 100%;
+	height: 50px;
+	background-color: rgba(189, 143, 96, 0.4);
+	position: absolute;
+	top: 0%;
+}
+#All{
+	width: 8%;
+	height: 100%;
+	background: linear-gradient(rgba(104, 76, 52, 0.8),rgba(189, 143, 96, 0.0));
+	position: absolute;
+	/* border: 1px solid black; */
+	font-size: 20px;
+	font-family: '毛笔';
+	padding-top: 0.8%;
+	text-align: center;
+	transition: all 0.3s linear;
+}
+#All:hover{
+	background: linear-gradient(to top,rgba(104, 76, 52, 0.8),rgba(189, 143, 96, 0.0));
+	color: white;
+}
+#My{
+	width: 8%;
+	height: 100%;
+	background: linear-gradient(to top,rgba(104, 76, 52, 0.8),rgba(189, 143, 96, 0.0));
+	position: absolute;
+	left: 8%;
+	font-size: 20px;
+	font-family: '毛笔';
+	padding-top: 0.8%;
+	text-align: center;
+}
+#My:hover{
+	background: linear-gradient(rgba(104, 76, 52, 0.8),rgba(189, 143, 96, 0.0));
+	color: white;
+}
+#SeesionSerchInput{
+	width: 20%;
+	height: 50%;
+	position: absolute;
+	right: 20%;
+	top: 30%;
+	font-size: 15px;
+	text-align: center;
+	font-family: '毛笔';
+}
+#SeesionSerchSubmit{
+	width: 8%;
+	height: 50%;
+	position: absolute;
+	right: 10%;
+	top: 30%;
+	font-size: 15px;
+	color: white;
+	text-align: center;
+	font-family: '毛笔';
+	background-color: rgba(136, 103, 69, 1.0);
+	border: none;
+}
+#SessionLeft{
+	width: 70%;
+	/* height: 1000px; */
+	/* background-color: aqua; */
+	border-right: 1px solid  rgba(136, 103, 69, 1.0);
+	position: absolute;
+	top: 50px;
+}
+.Sessionli{
+	position: relative;
+	width: 100%;
+	height: 130px;
+	background-color: rgba(136, 103, 69, 0.4);
+	margin-top: 20px;
+}
+.Sessionli:hover{
+	background-color: rgba(156, 117, 79, 0.4);
+}
+.Sessionli-title{
+	width: 100%;
+	height: 30%;
+	/* background-color:red; */
+	position: absolute;
+	top: 5%;
+}
+.li-title{
+	width: 30%;
+	height: 100%;
+	position: absolute;
+	left: 5%;
+	text-align: center;
+	font-size: 20px;
+	font-family: '毛笔';
+	padding-top: 2%;
+	text-align: center;
+}
+.BuildTime{
+	width: 30%;
+	height: 100%;
+	position: absolute;
+	right: 5%;
+	text-align: center;
+	font-size: 15px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+.Sessionli-introduction{
+	width: 100%;
+	height: 40%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	bottom: 20%;
+}
+.introduction{
+	width: 30%;
+	height: 100%;
+	
+	position: absolute;
+	left: 5%;
+	text-align: center;
+	font-size: 20px;
+	font-family: '毛笔';
+	padding-top: 2%;
+	text-align: center;
+	overflow:hidden;
+}
+.BuildUser{
+	width: 30%;
+	height: 100%;
+	position: absolute;
+	right: 5%;
+	text-align: center;
+	font-size: 15px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+#Sessionright{
+	width: 30%;
+	height: 410px;
+	/* background-color: aqua; */
+	position: absolute;
+	top: 50px;
+	left: 70%;
+}
+#User-tx{
+	width: 100px;
+	height: 100px;
+	position: absolute;
+	
+	left: 37%;
+	top: 10%;
+	/* background-color: rebeccapurple; */
+}
+#User-tx img{
+	width: 90%;
+	height: 90%;
+	position: absolute;
+	top: 5%;
+	left: 5%;
+}
+#User-name{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	text-align: center;
+	top: 40%;
+	font-size: 25px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+#User-Grade{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	text-align: center;
+	top: 50%;
+	font-size: 25px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+#User-Charge{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	text-align: center;
+	top: 60%;
+	font-size: 25px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+#User-Charge a{
+	border-bottom: 1px solid black;
+}
+#User-fabu{
+	width: 100%;
+	height: 10%;
+	position: absolute;
+	text-align: center;
+	top: 70%;
+	font-size: 25px;
+	font-family: '毛笔';
+	padding-top: 3%;
+	text-align: center;
+}
+#User-fabu a{
+	border-bottom: 1px solid black;
+}
+.Session-like{
+	width: 8%;
+	height: 20%;
+	position: absolute;
+	left: 72%;
+	top: 73%;
+	text-align: center;
+	font-size: 20px;
+	font-family: '毛笔';
+	color: white;
+	/* background-color: rebeccapurple; */
+	
+}
+.Session-like img{
+	width: 20px;
+	height: 20px;
+	margin-top: 3%;
+	top: 4%;
+	/* margin-left: 3%; */
+	float: left;
+}
+	
+.Session-like p{
+	position: absolute;
+	left: 30px;
+}
+.Session-dislike{
+	width: 8%;
+	height: 20%;
+	position: absolute;
+	left: 80%;
+	top: 73%;
+	text-align: center;
+	font-size: 20px;
+	font-family: '毛笔';
+	color: white;
+	/* background-color: rebeccapurple; */
+}
+.Session-dislike img{
+	width: 20px;
+	height: 20px;
+	margin-top: 3%;
+	top: 4%;
+	/* margin-left: 3%; */
+	float: left;
+}
+	
+.Session-dislike p{
+	position: absolute;
+	left: 30px;
+}
+
+.Session-message{
+	width: 8%;
+	height: 20%;
+	position: absolute;
+	left: 87.5%;
+	top: 73%;
+	text-align: center;
+	font-size: 20px;
+	font-family: '毛笔';
+	color: white;
+}
+
+.Session-message img{
+	width: 20px;
+	height: 20px;
+	margin-top: 3%;
+	top: 4%;
+	/* margin-left: 3%; */
+	float: left;
+}
+
+#SendBox{
+	width: 60%;
+	height: 16%;
+	position: absolute;
+	left: 20%;
+	background-color: rgba(139, 106, 71, 0.5);
+	backdrop-filter: blur(6px);
+	bottom: 0%;
+}
+#Textarea{
+	width:60%;
+	height: 80%;
+	position: absolute;
+	background-color: rgba(139, 106, 71, 1);
+	left: 10%;
+	top: 10%;
+}
+#Textarea textarea{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	resize: none;
+	background: none;
+	/* border: 1px solid white; */
+	font-size: 20px;
+	font-family: '毛笔';
+	/* background-color: rebeccapurple; */
+	line-height: 220%;
+	color: white;
+	text-indent: 3em;
+	padding-left: 5%;
+	padding-right: 5%;
+	 word-spacing: 3em;
+}
+#SendButton{
+	width: 10%;
+	height: 30%;
+	background-color: rgba(129, 96, 65, 1.0);
+	position: absolute;
+	right: 15%;
+	bottom: 10%;
+
+}
+#SendButton input{
+	width: 100%;
+	height: 100%;
+	background-color: rgba(129, 96, 65, 1.0);
+	border: none;
+	font-size: 20px;
+	color: white;
+	font-family: '毛笔';
+	text-align: center;
+}
+#Main-text{
+	width: 80%;
+	height: 100%;
+	position: absolute;
+	right: 0;
+	resize: none;
+	background: none;
+	/* border: 1px solid white; */
+	font-size: 20px;
+	font-family: '毛笔';
+	/* background-color: rebeccapurple; */
+	line-height: 220%;
+	color: white;
+	text-indent: 3em;
+	padding-left: 5%;
+	padding-right: 5%;
+	 word-spacing: 3em;
+	 overflow: scroll;
+	 border-left: 1px solid  rgba(136, 103, 69, 1.0);
+}
+#Builder{
+	width: 20%;
+	height: 43%;
+	position: absolute;
+	text-align: center;
+}
+#BuilderID{
+	width: 100%;
+	height: 50%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 0%;
+	padding-top: 2%;
+	font-size: 20px;
+	font-family: '毛笔';
+}
+	
+#BuilderTime{
+	width: 100%;
+	height: 50%;
+	padding-top: 2%;
+	/* background-color: rebeccapurple; */
+	position: absolute;
+	top: 50%;
+	font-size: 15px;
+	font-family: '毛笔';
+}
